@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App_PI</string>
+    <string name="slogon">Recyclez,Participez,Changez le monde!</string>
+    <string name="btninscription">S\'inscrire</string>
+    <string name="btnRegister">Se Connecter</string>
+    <string name="bienvenue">Vous êtes les Bienvenus !</string>
+    <string name="titre_formulaire">Veuillez entrer vos données !</string>
+    <string name="nom">Nom</string>
+    <string name="prenom">Prénom</string>
+    <string name="motdepasse">Mot de passe</string>
+    <string name="confirmer_mdp">Confirmez votre mot de passe</string>
+    <string name="email">Email</string>
+    <string name="telephone">Numéro de téléphone</string>
+    <string name="date_naissance">Date de naissance</string>
+    <string name="valider">Valider</string>
+</resources>

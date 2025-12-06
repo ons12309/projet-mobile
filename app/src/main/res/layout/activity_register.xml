@@ -1,0 +1,148 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="@color/white2">
+
+    <!-- Barre en haut avec la flèche -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnBackHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_arrow_back"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/retour_accueil"
+            android:padding="4dp"
+            android:scaleType="fitCenter"
+            android:layout_gravity="start"
+            app:tint="@color/vert_background" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/M_Bienvenue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/bienvenue"
+        android:textColor="@color/vert_background"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        android:gravity="center"/>
+
+    <!-- Sous-titre -->
+    <TextView
+        android:id="@+id/Titre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/titre_formulaire"
+        android:textColor="@color/gris"
+        android:textSize="20sp"
+        android:layout_marginTop="8dp"
+        android:gravity="center"/>
+
+    <!-- Nom -->
+    <EditText
+        android:id="@+id/editTextNom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/nom"
+        android:inputType="textPersonName"
+        android:textColor="@color/gris"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Prénom -->
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/prenom"
+        android:inputType="textPersonName"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Mot de passe -->
+    <EditText
+        android:id="@+id/editTextPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/motdepasse"
+        android:inputType="textPassword"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Confirmer mot de passe -->
+    <EditText
+        android:id="@+id/editTextPasswordConf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/confirmer_mdp"
+        android:inputType="textPassword"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/editTextEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="@string/email"
+        android:inputType="textEmailAddress"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Téléphone -->
+    <EditText
+        android:id="@+id/editTextPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/telephone"
+        android:inputType="phone"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"/>
+
+
+    <EditText
+        android:id="@+id/editTextDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/date_naissance"
+        android:inputType="date"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"/>
+
+
+    <Button
+        android:id="@+id/buttonValider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/vert_background"
+        android:text="@string/valider"
+        android:textColor="@color/gris"
+        android:textSize="20sp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Footer -->
+    <TextView
+        android:id="@+id/tvFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="© 2025 GreenLife"
+        android:textColor="@color/cardview_dark_background"
+        android:textSize="12sp"
+        android:layout_marginTop="32dp"
+        android:gravity="center"/>
+
+</LinearLayout>
