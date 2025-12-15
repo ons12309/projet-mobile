@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/item_background"
+    android:layout_margin="8dp"
+    android:elevation="4dp">
+
+    <!-- Titre de l'article -->
+    <EditText
+        android:id="@+id/editTitle"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Titre de l'article"
+        android:inputType="text"
+        android:padding="12dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="12dp"
+        android:textColor="@color/black"
+        android:textSize="16sp"/>
+
+    <!-- Contenu de l'article -->
+    <EditText
+        android:id="@+id/editContent"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Contenu de l'article"
+        android:inputType="textMultiLine"
+        android:padding="12dp"
+        android:gravity="top"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/black"
+        android:textSize="14sp"/>
+
+    <!-- Bouton enregistrer -->
+    <Button
+        android:id="@+id/btnSaveArticle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enregistrer"
+        android:backgroundTint="@color/vert_background"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:padding="12dp"/>
+</LinearLayout>

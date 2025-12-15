@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/item_background"
+    android:layout_marginBottom="12dp"
+    android:elevation="4dp">
+
+    <!-- Titre de l'article -->
+    <TextView
+        android:id="@+id/tvArticleTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Titre de l'article"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/vert_background"
+        android:ellipsize="end"
+        android:maxLines="2"/>
+
+    <!-- Contenu de l'article -->
+    <TextView
+        android:id="@+id/tvArticleContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Contenu de l'article..."
+        android:textSize="14sp"
+        android:textColor="@color/gris"
+        android:layout_marginTop="6dp"
+        android:ellipsize="end"
+        android:maxLines="3"/>
+
+    <!-- Date de l'article -->
+    <TextView
+        android:id="@+id/tvArticleDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="01/01/2025"
+        android:textSize="12sp"
+        android:textColor="@color/gris"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

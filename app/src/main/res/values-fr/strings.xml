@@ -1,0 +1,37 @@
+<resources>
+    <!-- Accueil / Navigation -->
+    <string name="app_name">App PI</string>
+    <string name="retour_accueil">Retour à l\'accueil</string>
+    <string name="retour_dashboard">Retour au tableau de bord</string>
+
+    <!-- Login -->
+    <string name="connexion">Connexion</string>
+    <string name="email">Email</string>
+    <string name="motdepasse">Mot de passe</string>
+    <string name="oublie_mdp">Mot de passe oublié ?</string>
+
+    <!-- Register -->
+    <string name="inscription">Inscription</string>
+    <string name="titre_formulaire">Formulaire d\'inscription</string>
+    <string name="prenom">Prénom</string>
+    <string name="nom">Nom</string>
+    <string name="confirmer_mdp">Confirmer le mot de passe</string>
+    <string name="valider">Valider</string>
+    <string name="bienvenue">Bienvenue</string>
+    <string name="telephone">Téléphone</string>
+    <string name="date_naissance">Date de naissance</string>
+
+    <!-- Profile -->
+    <string name="profil">Profil</string>
+    <string name="modifier_profil">Modifier le profil</string>
+    <string name="deconnexion">Déconnexion</string>
+    <string name="btn_articles">Articles</string>
+    <string name="btn_profile">Profil</string>
+
+    <!-- Messages / Erreurs -->
+    <string name="erreur_champ_vide">Veuillez remplir tous les champs.</string>
+    <string name="erreur_email_invalide">Adresse email invalide.</string>
+    <string name="erreur_mdp">Les mots de passe ne correspondent pas.</string>
+    <string name="inscription_reussie">Inscription réussie !</string>
+    <string name="connexion_reussie">Connexion réussie !</string>
+</resources>
