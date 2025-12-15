@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GreenLife CRUD</string>
+    <string name="toolbar_title">Centres de Recyclage</string>
+    <string name="empty_state_icon">empty state icon</string>
+    <string name="empty_state_title">Aucun centre de recyclage</string>
+    <string name="empty_state_description">Appuyez sur le bouton + pour ajouter un centre</string>
+    <string name="fab_add_centre">Add centre</string>
+</resources>

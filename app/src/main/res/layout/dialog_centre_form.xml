@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/vert_background"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:padding="16dp"
+        android:elevation="8dp">
+
+        <TextView
+            android:id="@+id/textViewDialogTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@color/black"
+            android:layout_marginBottom="24dp"
+            android:paddingBottom="8dp"
+            android:background="@color/white2"
+            android:drawablePadding="8dp" />
+
+        <!-- Name Field -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/textInputLayoutNom"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:startIconDrawable="@android:drawable/ic_menu_edit"
+            app:startIconTint="@color/gris"
+            app:errorEnabled="true"
+            app:helperText="Nom du centre de recyclage"
+            app:helperTextTextColor="@color/gris"
+            app:boxStrokeColor="@color/white2"
+            app:hintTextColor="@color/gris"
+            app:helperTextEnabled="true"
+            app:boxBackgroundColor="@color/white">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTextNom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nom"
+                android:inputType="textCapWords"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textColorHint="@color/gris" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Address Field -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/textInputLayoutAdresse"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:startIconDrawable="@android:drawable/ic_menu_mapmode"
+            app:startIconTint="@color/gris"
+            app:errorEnabled="true"
+            app:helperText="Adresse complète"
+            app:helperTextTextColor="@color/gris"
+            app:boxStrokeColor="@color/white2"
+            app:hintTextColor="@color/gris"
+            app:helperTextEnabled="true"
+            app:boxBackgroundColor="@color/white">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTextAdresse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Adresse"
+                android:inputType="textPostalAddress"
+                android:maxLines="3"
+                android:textColor="@color/black"
+                android:textColorHint="@color/gris" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Coordinates Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <!-- Latitude -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputLayoutLatitude"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                app:startIconDrawable="@android:drawable/ic_dialog_map"
+                app:startIconTint="@color/gris"
+                app:errorEnabled="true"
+                app:helperText="Latitude"
+                app:helperTextTextColor="@color/gris"
+                app:boxStrokeColor="@color/white2"
+                app:hintTextColor="@color/gris"
+                app:helperTextEnabled="true"
+                app:boxBackgroundColor="@color/white">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTextLatitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="ex: 45.5017"
+                    android:inputType="numberDecimal|numberSigned"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/gris" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Longitude -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputLayoutLongitude"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                app:startIconDrawable="@android:drawable/ic_dialog_map"
+                app:startIconTint="@color/gris"
+                app:errorEnabled="true"
+                app:helperText="Longitude"
+                app:helperTextTextColor="@color/gris"
+                app:boxStrokeColor="@color/white2"
+                app:hintTextColor="@color/gris"
+                app:helperTextEnabled="true"
+                app:boxBackgroundColor="@color/white">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTextLongitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="ex: -73.5673"
+                    android:inputType="numberDecimal|numberSigned"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/gris" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+
+        <!-- Type Field -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/textInputLayoutType"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:startIconDrawable="@android:drawable/ic_menu_sort_by_size"
+            app:startIconTint="@color/gris"
+            app:errorEnabled="true"
+            app:helperText="Types acceptés (ex: Plastique, Verre, Papier)"
+            app:helperTextTextColor="@color/gris"
+            app:boxStrokeColor="@color/white2"
+            app:hintTextColor="@color/gris"
+            app:helperTextEnabled="true"
+            app:boxBackgroundColor="@color/white">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTextType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Type"
+                android:inputType="textCapWords"
+                android:textColor="@color/black"
+                android:textColorHint="@color/gris" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:paddingTop="8dp"
+            android:background="@color/white2"
+            android:padding="8dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonCancel"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:text="Annuler"
+                android:textColor="@color/black"
+                app:strokeColor="@color/white2"
+                app:strokeWidth="2dp"
+                app:icon="@android:drawable/ic_menu_close_clear_cancel"
+                app:iconTint="@color/black" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonSave"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enregistrer"
+                android:backgroundTint="@color/vert_background"
+                android:textColor="@color/black"
+                app:icon="@android:drawable/ic_menu_save"
+                app:iconTint="@color/black" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
