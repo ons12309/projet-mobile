@@ -1,18 +1,36 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">App_PI</string>
-    <string name="Titre" translatable="false">GreenLife</string>
-    <string name="slogon">"Recycle, Participate, Change the world!"</string>
-    <string name="btninscription">Sign Up</string>
-    <string name="btnRegister">Log In</string>
-    <string name="bienvenue">Welcome!</string>
-    <string name="titre_formulaire">Please enter your information!</string>
-    <string name="nom">First Name</string>
-    <string name="prenom">Last Name</string>
-    <string name="motdepasse">Password</string>
-    <string name="confirmer_mdp">Confirm Password</string>
+    <!-- Home / Navigation -->
+    <string name="app_name">App PI</string>
+    <string name="retour_accueil">Back to Home</string>
+    <string name="retour_dashboard">Back to Dashboard</string>
+
+    <!-- Login -->
+    <string name="connexion">Login</string>
     <string name="email">Email</string>
-    <string name="telephone">Phone Number</string>
-    <string name="date_naissance">Date of Birth</string>
+    <string name="motdepasse">Password</string>
+    <string name="oublie_mdp">Forgot Password?</string>
+
+    <!-- Register -->
+    <string name="inscription">Register</string>
+    <string name="titre_formulaire">Registration Form</string>
+    <string name="prenom">First Name</string>
+    <string name="nom">Last Name</string>
+    <string name="confirmer_mdp">Confirm Password</string>
     <string name="valider">Submit</string>
+    <string name="bienvenue">Welcome</string>
+    <string name="telephone">Phone</string>
+    <string name="date_naissance">Date of Birth</string>
+
+    <!-- Profile -->
+    <string name="profil">Profile</string>
+    <string name="modifier_profil">Edit Profile</string>
+    <string name="deconnexion">Logout</string>
+    <string name="btn_articles">Articles</string>
+    <string name="btn_profile">Profile</string>
+    <!-- Messages / Errors -->
+    <string name="erreur_champ_vide">Please fill in all fields.</string>
+    <string name="erreur_email_invalide">Invalid email address.</string>
+    <string name="erreur_mdp">Passwords do not match.</string>
+    <string name="inscription_reussie">Registration successful!</string>
+    <string name="connexion_reussie">Login successful!</string>
 </resources>

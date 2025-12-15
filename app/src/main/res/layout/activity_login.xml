@@ -1,101 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center_horizontal"
+    android:gravity="center"
     android:padding="24dp"
-    android:background="@color/white2">
-    <LinearLayout
+    android:background="@color/vert_background">
+
+    <ImageView
+        android:id="@+id/imageViewLogo"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/capture_d__cran_2025_12_04_230706"
+        android:contentDescription="Logo" />
+
+    <TextView
+        android:id="@+id/tvTitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal">
-
-        <ImageButton
-            android:id="@+id/btnBackHome"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/ic_arrow_back"
-            android:background="@android:color/transparent"
-            android:contentDescription="@string/retour_accueil"
-            android:padding="4dp"
-            android:scaleType="fitCenter"
-            android:layout_gravity="start"
-            app:tint="@color/vert_background" />
-    </LinearLayout>
-    <TextView
-        android:id="@+id/M_Bienvenue"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Bienvenue !"
-        android:textColor="@color/vert_background"
-        android:textSize="30sp"
+        android:text="GreenLife"
+        android:textColor="@color/white"
+        android:textSize="45sp"
         android:textStyle="bold"
-        android:layout_marginTop="24dp"
-        android:gravity="center"/>
-
-    <!-- Sous-titre -->
-    <TextView
-        android:id="@+id/tvSousTitre"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Connectez-vous pour continuer"
-        android:textColor="@color/gris"
-        android:textSize="20sp"
-        android:layout_marginTop="8dp"
-        android:gravity="center"/>
+        android:gravity="center"
+        android:layout_marginTop="10dp"/>
 
     <EditText
         android:id="@+id/editTextEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
         android:hint="Email"
         android:inputType="textEmailAddress"
-        android:minHeight="48dp"
-        android:textColor="@color/gris"
-        android:autofillHints=""/>
+        android:background="@drawable/edittext_background"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
 
     <EditText
         android:id="@+id/editTextPassword"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
         android:hint="Mot de passe"
         android:inputType="textPassword"
-        android:minHeight="48dp"
-        android:textColor="@color/gris" />
-
-    <TextView
-        android:id="@+id/tvForgotPassword"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Mot de passe oublié ?"
-        android:textColor="@color/vert_background"
-        android:textSize="14sp"
-        android:textStyle="bold"
-        android:layout_marginTop="8dp"
-        android:gravity="center"/>
+        android:background="@drawable/edittext_background"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
 
     <Button
         android:id="@+id/btnLogin"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:backgroundTint="@color/vert_background"
         android:text="Se connecter"
-        android:textColor="@color/white"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/white"
         android:textSize="20sp"
-        android:layout_marginTop="16dp"/>
+        android:layout_marginTop="20dp"/>
 
     <TextView
-        android:id="@+id/tvFooter"
-        android:layout_width="wrap_content"
+        android:id="@+id/tvMessage"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="32dp"
+        android:textColor="@android:color/holo_red_light"
         android:gravity="center"
-        android:text="© 2025 GreenLife"
-        android:textColor="@color/cardview_dark_background"
-        android:textSize="12sp" />
+        android:textSize="14sp"
+        android:layout_marginTop="10dp"/>
 
 </LinearLayout>
